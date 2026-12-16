@@ -23,7 +23,7 @@
 
 <div align="center">
 
-🎓 **B.Tech CSE (Cybersecurity) @ MIT Manipal '27**
+
 <br/>
 🔐 **Post-quantum crypto · Distributed systems · P2P networks**
 <br/>
